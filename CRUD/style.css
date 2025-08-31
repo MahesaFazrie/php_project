@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    font-weight: 300;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+form {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    margin-bottom: 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="hidden"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border: 2px solid #e1e5e9;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #fff;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    transform: translateY(-2px);
+}
+
+form input::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+button,
+a {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 8px 5px;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    min-width: 120px;
+}
+
+button[type="submit"],
+a[href*="add"] {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+button[type="submit"]:hover,
+a[href*="add"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+a[href*="DisplayDataMahasiswa.php"],
+a:not([href*="edit"]):not([href*="delete"]):not([href*="add"]) {
+    background: #6c757d;
+    color: white;
+}
+
+a[href*="DisplayDataMahasiswa.php"]:hover {
+    background: #545b62;
+    transform: translateY(-2px);
+}
+
+form[method="GET"] {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+form[method="GET"] input {
+    flex: 1;
+    min-width: 250px;
+    margin: 0;
+}
+
+form[method="GET"] button,
+form[method="GET"] a {
+    margin: 0;
+    white-space: nowrap;
+}
+
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+table thead {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+}
+
+table th,
+table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+table th {
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 14px;
+}
+
+table tbody tr {
+    transition: all 0.3s ease;
+}
+
+table tbody tr:hover {
+    background: rgba(102, 126, 234, 0.05);
+    transform: scale(1.01);
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.actions {
+    text-align: center;
+}
+
+.actions a {
+    padding: 6px 12px;
+    margin: 2px;
+    font-size: 14px;
+    min-width: auto;
+    border-radius: 5px;
+}
+
+.actions a[href*="edit"] {
+    background: #28a745;
+    color: white;
+}
+
+.actions a[href*="edit"]:hover {
+    background: #218838;
+    transform: translateY(-1px);
+}
+
+.actions a[href*="delete"] {
+    background: #dc3545;
+    color: white;
+}
+
+.actions a[href*="delete"]:hover {
+    background: #c82333;
+    transform: translateY(-1px);
+}
+
+p {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 500;
+}
+
+p[style*="color:red"] {
+    background: #f8d7da;
+    color: #721c24 !important;
+    border: 1px solid #f5c6cb;
+}
+
+p:not([style*="color:red"]) {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+a[href*="addMahasiswa.php"] {
+    display: block;
+    max-width: 200px;
+    margin: 0 auto 25px auto;
+    text-align: center;
+    background: linear-gradient(45deg, #28a745, #20c997);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+a[href*="addMahasiswa.php"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+    
+    form {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    form[method="GET"] {
+        flex-direction: column;
+    }
+    
+    form[method="GET"] input {
+        min-width: 100%;
+    }
+    
+    table {
+        font-size: 14px;
+    }
+    
+    table th,
+    table td {
+        padding: 10px 8px;
+    }
+    
+    .actions a {
+        padding: 4px 8px;
+        font-size: 12px;
+        margin: 1px;
+    }
+    
+    button,
+    a {
+        padding: 10px 16px;
+        font-size: 14px;
+        min-width: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    table {
+        font-size: 12px;
+    }
+    
+    .actions {
+        white-space: nowrap;
+    }
+    
+    .actions a {
+        display: block;
+        margin: 2px 0;
+        width: 100%;
+    }
+}
